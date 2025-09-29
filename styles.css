@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background-image: url(./assets/dark-geo.jpg);
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+}
+p{
+    color: white;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+}
+h1, h2{
+    color: white;
+    font-weight: 1500;
+}
+h1{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding-top: 60px;
+}
+h2{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    text-decoration: underline;
+}
+h2:hover{
+    color: #19dbbb;
+    transition: .5s ease-in-out;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}  
+a:hover{
+    color: #19dbbb;
+    transition: .5s ease-in-out;
+} 
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 30px;;
+}
+.logo a{
+    font-size: 35px;
+    font-weight: 600;
+    color: white;
+}
+.logo a:hover{
+    color: #19dbbb;
+    transition: .5s ease-in-out;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+}
+.navbar a{
+    margin: 0 15px;
+    padding: 10px 15px;
+}
+.home-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:#08312a solid 5px;
+    width: 1000px;
+    height: 600px;
+    border-radius: 15%;
+    background: #08312a;
+    margin: 150px auto 30px auto;
+}
+.home-container:hover,.profile-pic:hover, .project-one:hover, .project-two:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #19dbbb;
+    transition: ease-in-out .7s;
+}
+
+
+.profile-pic{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+    background: transparent;
+    transition: ease-in-out .5s;
+}
+.about, .skills{
+    padding: 100px 20px;
+    margin: 0 150px;
+    margin-bottom: 30px;
+    color: white;
+}
+.skills{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.experience{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    color: white;
+}
+.job{
+    margin: 20px 0;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.job ul li{
+    margin: 0 150px;
+    color: white;
+    padding-left: 10px;
+    margin-left: auto;
+    position: relative;
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+.projects{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    margin: 0 150px;
+    margin-bottom: 30px;
+    color: white;
+}
+.project-list{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+.project-one, .project-two{
+    border: #08312a solid 5px;
+    border-radius: 15px;
+    margin: 20px;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    transition: ease-in-out .5s;
+}
+.contacts{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    margin: 0 150px;
+    margin-bottom: 30px;
+    color: white;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #08312a;
+    color: white;
+}
+
